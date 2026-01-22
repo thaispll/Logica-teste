@@ -1,0 +1,205 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+/* Reset básico e fontes */
+* {
+    margin: 0; /* Remove margens externas padrão de todos os elementos */
+    padding: 0; /* Remove preenchimento interno padrão de todos os elementos */
+    box-sizing: border-box; /* Faz com que padding e border sejam incluídos no tamanho total do elemento */
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    /* Adiciona o escudo como fundo, com um gradiente escuro por cima para dar contraste */
+    background-color: #1a1a1a; /* Cor de fundo base */
+    background-image: linear-gradient(rgba(26, 26, 26, 0.7), rgba(26, 26, 26, 0.7)), url('https://upload.wikimedia.org/wikipedia/commons/9/93/Flamengo-RJ_%28BRA%29.png'); /* Gradiente com opacidade reduzida sobre o escudo */
+    background-position: center; /* Centraliza a imagem de fundo */
+    background-repeat: no-repeat; /* Evita que a imagem se repita */
+    background-size: contain; /* Ajusta o tamanho da imagem para caber na tela */
+    background-attachment: fixed; /* Mantém a imagem de fundo fixa durante a rolagem */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    color: white; /* Define a cor do texto do cabeçalho como branco */
+    padding: 20px; /* Adiciona 20px de preenchimento interno */
+    text-align: center; /* Centraliza o texto e conteúdo dentro do cabeçalho */    
+}
+
+header h1 {
+    margin-bottom: 15px; /* Adiciona uma margem de 15px abaixo do título */
+    font-size: 2.5em; /* Define o tamanho da fonte do título */
+    text-transform: uppercase; /* Transforma o texto do título em maiúsculas */
+    letter-spacing: 2px; /* Aumenta o espaçamento entre as letras */
+}
+
+.header-shield {
+    width: 45px; /* Define a largura do escudo */
+    height: auto; /* Mantém a proporção da imagem */
+    vertical-align: middle; /* Alinha o escudo verticalmente com o texto */
+    margin: 0 15px; /* Adiciona um espaçamento nas laterais do escudo */
+}
+
+header div {
+    display: flex; /* Ativa o layout flexbox para o contêiner da busca */
+    justify-content: center; /* Centraliza os itens (input e botão) horizontalmente */
+    align-items: center; /* Alinha os itens verticalmente */
+}
+
+input[type="text"] {
+    padding: 10px; /* Adiciona preenchimento interno ao campo de texto */
+    font-size: 1em; /* Define o tamanho da fonte */
+    border: 2px solid #000; /* Define uma borda preta de 2px */
+    border-radius: 5px 0 0 5px; /* Arredonda os cantos superior e inferior esquerdos */
+    width: 300px; /* Define a largura do campo de texto */
+    outline: none; /* Remove a borda de foco padrão do navegador */
+}
+
+#botao-busca {
+    padding: 10px 20px; /* Adiciona preenchimento interno ao botão */
+    font-size: 1em; /* Define o tamanho da fonte */
+    background-color: #000000; /* Define a cor de fundo como preto */
+    color: #ffffff; /* Define a cor do texto como branco */
+    border: 2px solid #000; /* Define uma borda preta de 2px */
+    border-left: none; /* Remove a borda esquerda para unir com o input */
+    border-radius: 0 5px 5px 0; /* Arredonda os cantos superior e inferior direitos */
+    cursor: pointer; /* Muda o cursor para uma "mãozinha" ao passar sobre o botão */
+    transition: background-color 0.3s ease; /* Cria uma transição suave para a cor de fundo */
+}
+
+#botao-busca:hover {
+    background-color: #333; /* Escurece o fundo do botão quando o mouse está sobre ele */
+}
+
+/* Conteúdo Principal */
+main {
+    flex: 1; /* Faz com que o conteúdo principal ocupe o espaço restante na vertical */
+    padding: 20px; /* Adiciona 20px de preenchimento interno */
+}
+
+main section {
+    max-width: 800px; /* Define uma largura máxima para o conteúdo da seção */
+    margin: 0 auto; /* Centraliza a seção horizontalmente na página */
+}
+
+/* Título para as seções de jogadores e técnicos */
+.section-title {
+    color: #ff0000; /* Cor vermelha para o título */
+    text-align: center; /* Centraliza o texto */
+    margin-bottom: 20px; /* Espaço abaixo do título */
+    margin-top: 20px; /* Espaço acima do título */
+}
+/* Grid para os cards dos jogadores */
+.player-grid {
+    display: grid; /* Ativa o layout de grid */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Reduz o tamanho mínimo dos cards para que mais caibam */
+    gap: 20px; /* Espaçamento entre os cards */
+}
+
+.player-card {
+    background-color: #111; /* Fundo do card um pouco mais claro que o body */
+    border: 1px solid #333; /* Borda sutil */
+    border-radius: 8px; /* Cantos arredondados */    
+    text-align: center; /* Centraliza o texto dentro do card */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efeito de transição suave */
+    overflow: hidden; /* Garante que a imagem não ultrapasse os cantos arredondados */
+    display: flex;
+    flex-direction: column;
+}
+
+.player-card:hover {
+    transform: translateY(-5px); /* Eleva o card ao passar o mouse */
+    box-shadow: 0 5px 15px rgba(204, 0, 0, 0.4); /* Adiciona uma sombra vermelha */
+}
+ 
+.player-card .player-photo {
+    width: 100%; /* A imagem ocupa toda a largura do card */
+    aspect-ratio: 1 / 1; /* Força a imagem a ser um quadrado (largura = altura) */
+    object-fit: cover; /* Garante que a imagem cubra o espaço quadrado sem distorcer */
+    border-bottom: 3px solid #CC0000; /* Borda vermelha na parte inferior da foto */
+}
+
+.player-card h2 {
+    color: #CC0000; /* Cor do título do card em vermelho */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+}
+
+/* Adiciona padding ao conteúdo de texto do player-card */
+.player-card h2, .player-card p {
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 15px;
+}
+
+/* Seção de Troféus */
+.trophy-section {
+    margin-top: 40px; /* Espaço acima da seção de títulos */
+}
+
+.trophy-card {
+    display: flex; /* Ativa o layout flexbox para o card */
+    align-items: center; /* Alinha os itens verticalmente */
+    background-color: #111; /* Fundo do card */
+    border: 1px solid #333; /* Borda sutil */
+    border-radius: 8px; /* Cantos arredondados */
+    margin-bottom: 20px; /* Espaço entre os cards de troféu */
+    padding: 20px; /* Preenchimento interno */
+    gap: 20px; /* Espaço entre a imagem e o texto */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Efeito de transição */
+}
+
+.trophy-card:hover {
+    transform: translateY(-5px); /* Eleva o card ao passar o mouse */
+    box-shadow: 0 5px 15px rgba(204, 0, 0, 0.4); /* Sombra vermelha */
+}
+
+.trophy-photo {
+    width: 100px; /* Largura reduzida para a imagem do troféu */
+    height: 100px; /* Altura reduzida para formar um quadrado */
+    object-fit: contain; /* Garante que a imagem inteira caiba no quadrado, sem cortar */
+    filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.2)); /* Leve brilho na imagem */
+}
+
+.trophy-info {
+    text-align: left; /* Alinha o texto à esquerda */
+}
+
+.trophy-info h3 {
+    color: #CC0000; /* Cor do título em vermelho */
+    margin-bottom: 8px; /* Espaço abaixo do título */
+}
+
+.trophy-years {
+    margin-top: 10px; /* Espaço acima dos anos */
+    font-weight: bold; /* Deixa o texto dos anos em negrito */
+}
+
+/* Rodapé */
+.footer {
+    background-color: #000000; /* Define a cor de fundo do rodapé como preto */
+    color: #ccc; /* Define a cor do texto do rodapé para um cinza claro */
+    padding: 20px; /* Adiciona 20px de preenchimento interno */
+    text-align: center; /* Centraliza o conteúdo do rodapé */
+    border-top: 4px solid #CC0000; /* Adiciona uma borda vermelha de 4px no topo */
+}
+
+.footer-links {
+    /*list-style: none; Remove os marcadores de lista (bolinhas) */
+    display: flex; /* Ativa o layout flexbox para a lista de links */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    gap: 20px; /* Adiciona um espaço de 20px entre os links */
+    margin-top: 10px; /* Adiciona uma margem de 10px acima da lista de links */
+}
+
+.footer-links a {
+    color: #ffffff; /* Define a cor dos links como branco */
+    text-decoration: none; /* Remove o sublinhado dos links */
+    transition: color 0.3s ease; /* Cria uma transição suave para a cor do texto */
+}
+
+.footer-links a:hover {
+    color: #CC0000; /* Muda a cor do link para vermelho quando o mouse está sobre ele */
+}

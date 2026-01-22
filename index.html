@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+        <title>Flamengo, Nosso time !</title>
+</head>
+<body>
+    <header>
+        <h1>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Flamengo-RJ_%28BRA%29.png" alt="Escudo do Flamengo" class="header-shield">
+            ! 🦈 Flamengo, o Maior do Mundo 🦈 !
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Flamengo-RJ_%28BRA%29.png" alt="Escudo do Flamengo" class="header-shield">
+        </h1>
+        <div>
+            <input type="text" placeholder="Pesquise por um ídolo ou título">
+            <button id="botao-busca">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div id="static-content">
+                <h2 class="section-title">Ídolos que Marcaram Época</h2>
+                <div id="idolos-grid" class="player-grid"></div>
+
+                <h2 class="section-title">Técnicos que Fizeram História</h2>
+                <div id="tecnicos-grid" class="player-grid"></div>
+
+                <div id="titulos-container" class="trophy-section">
+                    <h2 class="section-title">Galeria de Títulos</h2>
+                </div>
+            </div>
+
+            <div id="search-results">
+                <!-- Os artigos com os resultados da busca serão inseridos aqui dinamicamente -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer-location">Brasil - Resende - RJ</p>
+        <ul class="footer-links">
+                     <li><a href="https://www.instagram.com/jv.alves2/" target="_blank" rel="noopener noreferrer">instagram</a></li>
+        </ul>
+                <ul class="footer-links">
+                     <li><a href="https://github.com/zCaiP" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        </ul>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,396 @@
+{
+  "idolos": [
+    {
+      "nome": "Leandro",
+      "titulo": "Leandro, o Peixe-Frito",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrk5Gq2d12zKNPfAdACHQM-7kRYtW9DuC5dGwl0osXlCH0k9gfqE0oJhomvbUF2KWwvvRdow&s",
+      "descricao": "Considerado por muitos o maior lateral-direito da história do futebol brasileiro, Leandro foi um gênio que jogou sua carreira inteira no Flamengo. Dono de uma técnica refinada e elegância única, foi peça-chave na Geração de Ouro dos anos 80."
+    },
+    {
+      "nome": "Adílio",
+      "titulo": "Adílio, o Neguinho Bom de Bola",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRRtUs2s1J3AJ07Ig4R0F445Lpu7isSQqaxQ&s",
+      "descricao": "Meio-campista de imenso talento e autor de um dos gols na final do Mundial de 1981, Adílio era o motor do time. Com visão de jogo e passes precisos, foi um dos pilares da era mais vitoriosa do clube."
+    },
+    {
+      "nome": "Andrade",
+      "titulo": "Andrade, o Tromba",
+      "imagem": "https://www.museudapelada.com/storage/2021/10/andrade-1.jpg",
+      "descricao": "Volante clássico e elegante, Andrade foi o maestro do meio-campo rubro-negro por mais de uma década. Como jogador, conquistou tudo nos anos 80. Como técnico, levou o time ao hexacampeonato brasileiro em 2009."
+    },
+    {
+      "nome": "Zico",
+      "titulo": "Zico, o Galinho de Quintino",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKKJ9RJuk3Gy_1j_LEtH3G-pniEvfRp3eIhaHspF_JQDGAIbyq2mz-M2ksawiWC4haMHi0a8b8Gx6CxqlRDwdqqVy-yKGcpJAwTkvn2w&s=10",
+      "descricao": "Considerado o maior ídolo da história do Flamengo, Zico liderou o time na era mais vitoriosa do clube. Com uma técnica incomparável, marcou centenas de gols, conquistando a Libertadores e o Mundial de 1981, além de múltiplos campeonatos brasileiros. Sua genialidade em campo o eternizou como uma lenda do futebol mundial."
+    },
+    {
+      "nome": "Júnior",
+      "titulo": "Júnior, o Maestro",
+      "imagem": "https://i.ytimg.com/vi/UPrJDo0JhXY/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCqnrENsa62sl4M6XW6eVq0Orw5OA",
+      "descricao": "Leovegildo Lins da Gama Júnior é o jogador que mais vezes vestiu a camisa do Flamengo. Polivalente, brilhou como lateral e meio-campista, sendo peça fundamental na geração de ouro dos anos 80 e retornando para liderar o time ao título brasileiro de 1992, já com 38 anos."
+    },
+    {
+      "nome": "Gabigol",
+      "titulo": "Gabigol, o Predestinado",
+      "imagem": "https://s2-oglobo.glbimg.com/XfHkEhtzCGrbE1fkRk3TFOjNgBI=/0x0:7600x9500/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/Q/H/cVBPDuQJApvBwobcFrYA/109033458-rio-de-janeiro-rj-03-11-2024-flamengo-x-atletico-mg-partida-valida-pela-final-jog.jpg",
+      "descricao": "Gabriel Barbosa, o Gabigol, tornou-se um dos maiores ídolos da nova geração. Decisivo, marcou os dois gols na final histórica da Libertadores de 2019, quebrando um jejum de 38 anos. Com muitos gols pelo clube, colecionou títulos e se firmou como o 'artilheiro das decisões'."
+    },
+    {
+      "nome": "Nunes",
+      "titulo": "O Artilheiro das Decisões",
+      "imagem": "https://i.ytimg.com/vi/YUgm3iKpY3E/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAaA2SDCbiLswdlcxnXW5PS_nBtHg",
+      "descricao": "Atacante decisivo e implacável. Nunes marcou gols cruciais em todas as grandes finais do Flamengo no início dos anos 80, incluindo os dois gols na final do Mundial Interclubes de 1981 contra o Liverpool, garantindo o topo do mundo ao Rubro-Negro."
+    },
+    {
+      "nome": "Raul Plassmann",
+      "titulo": "O Muralha dos Anos Dourados",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ99ro5Q0fKGZEUNBpUdnrDL8wailCfwDv1Hw&s",
+      "descricao": "Goleiro histórico do Flamengo na época de ouro (anos 70 e 80), conquistando a Libertadores e o Mundial de 1981. Famoso por sua agilidade e por jogar com boné, foi uma peça chave na defesa mais vitoriosa do clube."
+    },
+    {
+      "nome": "Dida",
+      "titulo": "O Vice-Rei de Zico",
+      "imagem": "https://terceirotempo.uol.com.br/imagens/19/98/w500_h140_qfl_fto_11998.webp",
+      "descricao": "Um dos maiores artilheiros da história do Flamengo antes da era Zico. Dida foi fundamental nas conquistas estaduais dos anos 50, sendo conhecido pela sua técnica apurada e capacidade de finalização, um verdadeiro ícone da Gávea."
+    },
+    {
+      "nome": "Sávio",
+      "titulo": "O Anjo Loiro da Gávea",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlQq2pVwZAJE_uL68AvOD9pPSfECw3HaxnrA&s",
+      "descricao": "Ponta-esquerda talentoso que brilhou na década de 90. Cria das categorias de base, conquistou vários títulos importantes como a Copa Mercosul e a Copa Ouro Sul-Americana, sendo um símbolo de garra e habilidade pela camisa rubro-negra."
+    },
+    {
+      "nome": "Domingos da Guia",
+      "titulo": "O Divino Mestre",
+      "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmyyRsO1oQHtJXWtOaw6f8bc6XpXlpTUgKC_HYZ4gBQGrqmSUq8Z9ri0zdjfaeUt02bq4rcCDV0yWuF2_uRS4L1kiFADUr8SZN7UjUzZrkTjOpKH8MBpVYN6U1z9xf-jEnAalg0-1NRPE/s1600/Domingos+da+Guia+4.png",
+      "descricao": "Considerado um dos maiores zagueiros brasileiros de todos os tempos. Liderou a equipe na conquista do Tri-Estadual (1942, 1943, 1944). Sua elegância, técnica de passe e antecipação tática fizeram dele um dos primeiros grandes mitos do Flamengo."
+    },
+    {
+      "nome": "Gérson",
+      "titulo": "O Canhotinha de Ouro",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSES8GwotVHW3lUDQh-92wIhoJRF5x67D6f5g&s",
+      "descricao": "Um dos maiores meio-campistas da história do futebol brasileiro. Gérson brilhou no Flamengo na década de 60, conhecido por sua visão de jogo incomparável e lançamentos precisos, ajudando o clube a conquistar o Torneio Rio-São Paulo de 1961."
+    },
+    {
+      "nome": "Zizinho",
+      "titulo": "Mestre Ziza",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJXNuowQITLvMrrHRoPKJ_qYCnFuiqjieWXQ&s",
+      "descricao": "Considerado por muitos o maior craque brasileiro antes de Pelé, Zizinho foi fundamental para o tricampeonato Carioca (1942, 1943, 1944). Um meia-atacante versátil e cerebral que marcou uma era no Flamengo."
+    },
+    {
+      "nome": "Bebeto",
+      "titulo": "O Artilheiro de Olhos Vendados",
+      "imagem": "https://www.museudapelada.com/storage/2021/10/b3-12.jpg",
+      "descricao": "Atacante rápido e oportunista, Bebeto teve duas passagens marcantes pelo Flamengo. Foi campeão brasileiro em 1987 e formou duplas de ataque históricas, sendo um dos grandes goleadores do clube em diferentes eras."
+    },
+    {
+      "nome": "Romário",
+      "titulo": "O Baixinho",
+      "imagem": "https://lncimg.lance.com.br/cdn-cgi/image/width=950,quality=75,fit=pad,format=webp/wp-content-galerias/uploads/2025/01/D9Noj0_XUAM7zdU.jpg",
+      "descricao": "Um dos atacantes mais letais do mundo. Romário teve passagens de destaque nos anos 90, sendo campeão Carioca e marcando gols antológicos. Sua presença sempre garantiu espetáculo e títulos, especialmente na Supercopa Mercosul de 1999."
+    },
+    {
+      "nome": "Dejan Petković",
+      "titulo": "O Sérvio Atômico",
+      "imagem": "https://terceirotempo.uol.com.br/imagens/57/84/w956_h500_arq_165784.webp",
+      "descricao": "Ídolo improvável, Petković foi crucial em dois momentos distintos. Em 2001, com o gol de falta no Carioca contra o Vasco. Em 2009, foi o maestro da inesquecível campanha que levou o Flamengo ao Hexacampeonato Brasileiro."
+    },
+    {
+      "nome": "Evaristo de Macedo",
+      "titulo": "A Lenda dos Anos 50",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkIuma5phrlq7mVvMVMSOVxNeXv_rXr-M_Gg&s",
+      "descricao": "Centroavante técnico e goleador, foi peça-chave na conquista do segundo tricampeonato Carioca (1953, 1954, 1955). Após brilhar no Flamengo, ele fez uma carreira notável na Europa, sendo um dos grandes nomes rubro-negros da era pré-Zico."
+    },
+    {
+      "nome": "Jair Rosa Pinto",
+      "titulo": "O Jajá",
+      "imagem": "https://jogada10.com.br/wp-content/uploads/2023/01/Jair-Rosa-Pinto-Flamengo.png",
+      "descricao": "Meia esquerda de rara habilidade. Jair foi um dos pilares do primeiro tricampeonato Carioca do Flamengo (1942-1944). Sua técnica apurada e liderança em campo o tornaram uma figura lendária do clube nas décadas de 40 e 50."
+    },
+    {
+      "nome": "Juan",
+      "titulo": "O Zagueiro Clássico",
+      "imagem": "https://i.superesportes.com.br/4JefstOYua-J2ZOSX5BpLuYIH4Q=/smart/imgsapp.mg.superesportes.com.br/app/noticia_126420360808/2017/12/08/446161/20171208203420899002a.jpg",
+      "descricao": "Cria da base, Juan teve duas passagens pelo clube. Consolidou-se como um dos zagueiros mais técnicos e elegantes da história rubro-negra e do futebol brasileiro. Conquistou vários títulos, incluindo a Copa do Brasil de 2006 e o Campeonato Brasileiro de 2009."
+    },
+    {
+      "nome": "Adriano",
+      "titulo": "O Imperador",
+      "imagem": "https://www.meiahora.com.br/_midias/jpg/2021/07/20/764x428/1_didico_-22477283.jpg",
+      "descricao": "A volta do Imperador em 2009 é um dos contos de fadas mais emocionantes do clube. Liderando o ataque com sua força física e chute potente, Adriano foi o principal catalisador para a conquista do Hexacampeonato Brasileiro."
+    },
+    {
+      "nome": "Tita",
+      "titulo": "O Coringa da Geração de Ouro",
+      "imagem": "https://colunadofla.com/wp-content/uploads/2015/04/Tita.png",
+      "descricao": "Meio-campista versátil e atacante, Tita foi peça fundamental na equipe campeã da Libertadores e do Mundial de 1981. Conhecido por sua garra e capacidade de atuar em diversas posições, ele era o elo entre o meio-campo de Zico e o ataque, acumulando títulos importantes em suas várias passagens pelo clube."
+    },
+    {
+      "nome": "Mozer",
+      "titulo": "O Xerife da Zaga",
+      "imagem": "https://www.museudapelada.com/storage/2023/02/image-19.png",
+      "descricao": "Um dos maiores zagueiros da história rubro-negra, Mozer impunha respeito pela sua técnica, velocidade e antecipação. Foi peça chave nas conquistas do Campeonato Brasileiro de 1983 e era conhecido por sua elegância na saída de bola, sendo um pilar defensivo na Geração de Ouro."
+    },
+    {
+      "nome": "Paulo César Carpegiani",
+      "titulo": "O Maestro Subestimado",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ431NfNgnMmzCkjcOwnOiz3r8n_t7bUvRpeQ&s",
+      "descricao": "Volante de grande técnica e inteligência tática, Carpegiani foi um dos pilares do meio-campo vitorioso de 1981, atuando ao lado de Adílio e Júnior. Além de sua contribuição em campo, ele se tornaria técnico campeão brasileiro pelo clube em 1982 e 2018."
+    },
+    {
+      "nome": "Cláudio Adão",
+      "titulo": "O Centroavante Artilheiro",
+      "imagem": "https://www.museudapelada.com/storage/2021/10/IMG_1564.jpeg",
+      "descricao": "Atacante de rara habilidade e exímio finalizador, Cláudio Adão marcou época no final dos anos 70 e início dos 80. Embora muitas vezes ofuscado pelos gigantes daquela era, ele foi o artilheiro do Campeonato Carioca de 1980 e peça vital na consolidação da equipe vencedora."
+    },
+    {
+      "nome": "Leônidas da Silva",
+      "titulo": "O Diamante Negro",
+      "imagem": "https://sm.com.br/wp-content/uploads/2024/03/F5a3KmRXkAEGHfz-edited.jpg",
+      "descricao": "Uma lenda do futebol mundial e um dos maiores ídolos do Flamengo na década de 1930 e início dos 40. Leônidas é creditado como o inventor ou popularizador do gol de bicicleta, sendo um centroavante espetacular que liderou o time rumo aos seus primeiros grandes títulos Cariocas, incluindo o de 1939."
+    },
+    {
+      "nome": "Fio Maravilha",
+      "titulo": "A Lenda da Cultura Pop",
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiWZzzf5CF0q7EzB9eQ7zwCUAU1zNmXqikqQ&s",
+      "descricao": "Atacante que se tornou um ícone do folclore rubro-negro, eternizado na famosa canção de Jorge Ben Jor. Fio Maravilha jogou no Flamengo entre os anos 60 e 70, e embora não fosse um artilheiro de elite, sua garra e conexão com a torcida o transformaram em uma figura lendária e inesquecível do clube."
+    },
+    {
+      "nome": "Zagallo",
+      "titulo": "O Formiga Atômica Rubro-Negra",
+      "imagem": "https://flamengoalternativo.wordpress.com/wp-content/uploads/2024/01/zagallo.jpg",
+      "descricao": "Antes de se tornar um técnico multicampeão mundial, Mário Jorge Lobo Zagallo foi um ponta-esquerda habilidoso no Flamengo entre 1951 e 1958. Participou ativamente da conquista do histórico Tri-campeonato Carioca de 1953, 1954 e 1955, solidificando sua identidade com o clube que o formou."
+    },
+    {
+      "nome": "Nonô",
+      "titulo": "O Primeiro Grande Artilheiro",
+      "imagem": "https://s2-ge.glbimg.com/0J1laEIq6wDnkYqIRgw7VZkS2SY=/0x0:394x538/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2020/T/3/jOW84rTNa90BWAsLZzWA/jarbas.jpg",
+      "descricao": "Um dos primeiros grandes goleadores do Flamengo, Nonô foi um atacante prolífico nas décadas de 1920 e 1930. Ele detém o recorde de mais gols marcados em uma única edição do Campeonato Carioca (29 gols em 1927) e é um nome crucial na história inicial do clube."
+    },
+    {
+      "nome": "Jordan",
+      "titulo": "O Capitão do Tri dos Anos 40",
+      "imagem": "https://terceirotempo.uol.com.br/imagens/35/09/w500_h140_qfl_fto_13509.webp",
+      "descricao": "Zagueiro central e capitão da equipe que conquistou o primeiro Tri-campeonato Carioca da história do Flamengo (1942, 1943 e 1944). Jordan era sinônimo de liderança e solidez defensiva, sendo uma figura imponente e essencial para estabelecer o domínio rubro-negro na década de 40."
+    }
+  ],
+  "tecnicos": [
+    {
+      "nome": "Carlinhos",
+      "titulo": "Carlinhos, o Violino",
+      "imagem": "https://colunadofla.com/wp-content/uploads/2022/05/carlinhos-violino-flamengo.jpg",
+      "descricao": "Ídolo como jogador e técnico, Carlinhos teve várias passagens pelo comando do Flamengo. Conhecido por seu estilo calmo e por revelar grandes talentos da base, foi campeão brasileiro em 1992 e da Copa Mercosul em 1999."
+    },
+    {
+      "nome": "Cláudio Coutinho",
+      "imagem": "https://upload.wikimedia.org/wikipedia/pt/thumb/1/1d/Claudio_Coutinho.jpg/330px-Claudio_Coutinho.jpg",
+      "descricao": "Foi o comandante intelectual da 'Geração de Ouro'. Com métodos inovadores para a época, liderou o time nas conquistas do Campeonato Brasileiro de 1980 e da inesquecível Libertadores e Mundial de 1981."
+    },
+    {
+      "nome": "Jorge Jesus",
+      "imagem": "https://conteudo.imguol.com.br/c/esporte/ba/2020/02/27/jorge-jesus-apos-o-titulo-do-flamengo-na-recopa-1582840922619_v2_1x1.jpg",
+      "descricao": "O 'Mister' revolucionou o futebol brasileiro em 2019. Em pouco mais de um ano, levou o Flamengo a um patamar de domínio avassalador, conquistando o Campeonato Brasileiro e a Libertadores com um futebol que encantou o país."
+    },
+    {
+      "nome": "Flávio Costa",
+      "imagem": "https://terceirotempo.uol.com.br/imagens/22/71/w472_h581_arq_112271.webp",
+      "descricao": "Flávio Costa é uma figura monumental, sendo o técnico responsável por conduzir o Flamengo ao seu primeiro tricampeonato carioca (1942, 1943 e 1944). Sua passagem marcou o início de uma era de profissionalismo e grandes conquistas no clube, consolidando o Flamengo como uma potência nacional.",
+      "titulo": "O Pai do Primeiro Tri"
+    },
+    {
+      "nome": "Zezé Moreira",
+      "imagem": "https://terceirotempo.uol.com.br/imagens/63/54/w700_h342_arq_26354.webp",
+      "descricao": "Irmão de Aymoré Moreira e de Brandão, Zezé Moreira comandou o Flamengo no início dos anos 50, sendo o grande responsável pelo segundo tricampeonato carioca (1953, 1954 e 1955). Sua liderança tática e capacidade de montar esquadrões vitoriosos o colocam entre os maiores estrategistas da história rubro-negra.",
+      "titulo": "O Estrategista do Segundo Tri"
+    },
+    {
+      "nome": "Mário Zagallo",
+      "imagem": "https://lncimg.lance.com.br/uploads/2024/01/Zagallo_Flamengo10-25.01-P-aspect-ratio-512-320.jpeg",
+      "descricao": "Com múltiplas passagens pelo clube, Zagallo tem uma profunda ligação com o Flamengo, tanto como jogador quanto como técnico. Ele conquistou o Campeonato Carioca de 1984 (encerrando um jejum) e voltou ao clube em 1999 para conquistar a Copa Mercosul e mais um Campeonato Carioca, demonstrando sua longevidade e sucesso.",
+      "titulo": "O Velho Lobo Rubro-Negro"
+    },
+    {
+      "nome": "Sebastião Lazaroni",
+      "imagem": "https://ludopedio.org.br/wp-content/uploads/IMG_3668-600x400.jpg",
+      "descricao": "Lazaroni é lembrado por ter comandado a equipe que conquistou o Campeonato Brasileiro de 1987 (Copa União - Módulo Verde). Sua gestão foi crucial na manutenção da força do elenco em um período de transição política no futebol nacional, garantindo um dos títulos mais importantes da história do clube.",
+      "titulo": "Campeão da Copa União 1987"
+    },
+    {
+      "nome": "Paulo César Carpegiani",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8b/ENTRENAMIENTO_FLAMENGO_%2826926085828%29.jpg",
+      "descricao": "Após fazer parte do elenco vitorioso de 1981, Carpegiani assumiu o comando técnico logo depois e manteve a hegemonia rubro-negra, conquistando o Campeonato Carioca de 1982. Ele teve diversas passagens pelo clube, sempre com o desafio de gerir grandes talentos e buscar títulos imediatos.",
+      "titulo": "O Comandante de 1982"
+    }
+  ],
+  "titulos": [
+    {
+      "nome": "Copa Intercontinental (Mundial)",
+      "quantidade": 1,
+      "imagem": "https://campeaodomundo1981.com.br/wp-content/uploads/2021/11/f5e080c8e7c6489cd51113106f2beba5-1.jpg",
+      "descricao": "A maior glória. Em 1981, o Flamengo encantou o mundo em Tóquio ao vencer o Liverpool por 3 a 0, com uma atuação de gala de Zico e companhia, conquistando o planeta.",
+      "anos": "1981"
+    },
+    {
+      "nome": "Copa Libertadores da América",
+      "quantidade": 3,
+      "imagem": "https://http2.mlstatic.com/D_NQ_NP_863722-MLB76371966395_052024-O.webp",
+      "descricao": "A obsessão da América foi conquistada três vezes. A primeira em 1981, a segunda em 2019 com uma virada heroica, e a terceira em 2022, de forma invicta.",
+      "anos": "1981, 2019, 2022"
+    },
+    {
+      "nome": "Campeonato Brasileiro",
+      "quantidade": 8,
+      "imagem": "https://blog.futfanatics.com.br/wp-content/uploads/2022/08/CAPA-BLOG-1.jpg",
+      "descricao": "O Flamengo se estabeleceu como uma potência nacional, conquistando o Brasileirão em diversas décadas, com esquadrões que marcaram a história do futebol brasileiro.",
+      "anos": "1980, 1982, 1983, 1987, 1992, 2009, 2019, 2020"
+    },
+    {
+      "nome": "Copa do Brasil",
+      "quantidade": 5,
+      "imagem": "https://app.globoesporte.globo.com/futebol/copa-do-brasil/uma-taca-dificil-de-levar-pra-casa/assets/images/taca-360-768/taca_360_01.jpg",
+      "descricao": "Um dos maiores campeões do torneio mais democrático do país, o Flamengo levantou a taça em finais emocionantes, mostrando a força de sua torcida e tradição.",
+      "anos": "1990, 2006, 2013, 2022, 2024"
+    },
+    {
+      "nome": "Copa Mercosul",
+      "quantidade": 1,
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ03ZS_Mhs8sXHt4qJtYbNTmGuOa5g63FSVdQ&s",
+      "descricao": "Em 1999, com um time repleto de estrelas como Romário e Petkovic, o Flamengo conquistou a Copa Mercosul em uma final emocionante contra o Palmeiras, garantindo mais um título internacional para sua galeria.",
+      "anos": "1999"
+    },
+    {
+      "nome": "Recopa Sul-Americana",
+      "quantidade": 1,
+      "imagem": "https://extra.globo.com/incoming/24273379-c57-49f/w976h550-PROP/recopa.jpg",
+      "descricao": "Após a conquista da Libertadores de 2019, o Flamengo enfrentou o Independiente del Valle e venceu a Recopa Sul-Americana de 2020, coroando um período de hegemonia no continente.",
+      "anos": "2020"
+    },
+    {
+      "nome": "Campeonato Carioca",
+      "quantidade": 37,
+      "imagem": "https://s2.glbimg.com/WnSZNx31MdV9c5XukpSwBHUwOUA=/620x470/smart/s.glbimg.com/es/ge/f/original/2015/04/13/taca.jpg",
+      "descricao": "O principal e mais antigo título estadual do clube, demonstrando hegemonia no futebol do Rio de Janeiro ao longo de mais de um século.",
+      "anos": "1914, 1915, 1920, 1921, 1925, 1927, 1939, 1942, 1943, 1944, 1953, 1954, 1955, 1963, 1965, 1972, 1974, 1978, 1979 (Especial), 1979 (Extra), 1981, 1986, 1991, 1996, 1999, 2000, 2001, 2004, 2007, 2008, 2009, 2011, 2014, 2017, 2019, 2020, 2021, 2024"
+    },
+    {
+      "nome": "Taça Guanabara",
+      "quantidade": 24,
+      "imagem": "https://extra.globo.com/incoming/24265628-eb4-421/w976h550-PROP/tg1-.jpg",
+      "descricao": "Título correspondente ao primeiro turno do Campeonato Carioca, muitas vezes garantindo vaga na final do estadual e refletindo a força inicial da equipe na temporada.",
+      "anos": "1970, 1972, 1973, 1978, 1979, 1980, 1981, 1982, 1984, 1988, 1989, 1995, 1996, 1999, 2001, 2004, 2007, 2008, 2011, 2014, 2018, 2020, 2021, 2024"
+    },
+    {
+      "nome": "Taça Rio",
+      "quantidade": 9,
+      "imagem": "https://s2.glbimg.com/6lM0SJe7aPuWKZN7Ca-OG4WxyGFnuqTaWGGUYjrGB8MuDPZL9jivbZl_YSxneDJl/s.glbimg.com/es/ge/f/original/2012/04/27/taca-rio_div1024.jpg",
+      "descricao": "Título correspondente ao segundo turno do Campeonato Carioca, importante etapa na conquista do título estadual e símbolo de consistência ao longo da temporada.",
+      "anos": "1983, 1985, 1986, 1991, 1996, 2000, 2004, 2019, 2020"
+    },
+    {
+      "nome": "Torneio Rio-São Paulo",
+      "quantidade": 1,
+      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnLLOhes6xoiInd4ojWHy7HLYixRyNk5jKlw&s",
+      "descricao": "Uma das competições inter-regionais mais prestigiadas do país em sua época, colocando frente a frente os gigantes dos dois estados mais fortes do futebol brasileiro.",
+      "anos": "1961"
+    },
+    {
+      "nome": "Torneio dos Campeões (CBF)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1982_tacaguanabara.jpg",
+      "descricao": "Torneio nacional de grande relevância realizado pela CBF, reunindo campeões estaduais e nacionais da época. Reconhecido por alguns como um título equivalente a uma Taça Nacional.",
+      "anos": "1982"
+    },
+    {
+      "nome": "Copa Ouro Sul-Americana",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1996_copaouro.jpg",
+      "descricao": "Título oficial da CONMEBOL que reunia os campeões das principais competições continentais. O Flamengo conquistou o título de forma invicta.",
+      "anos": "1996"
+    },
+    {
+      "nome": "Supercopa do Brasil",
+      "quantidade": 2,
+      "imagem": "https://cdn.media-acidadeon.com.br/ribeiraopreto/wp-content/uploads/sites/3/2023/08/inshot_20230128_140729051.jpg",
+      "descricao": "Disputa anual entre o Campeão Brasileiro e o Campeão da Copa do Brasil, reafirmando o domínio nacional do Flamengo em anos recentes.",
+      "anos": "2020, 2021"
+    },
+    {
+      "nome": "Troféu Ramón de Carranza (Espanha)",
+      "quantidade": 2,
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/88/Trofeo_ramon_carranza_en_lisboa.jpg",
+      "descricao": "Um dos torneios amistosos de verão mais tradicionais da Europa, conquistado pelo Flamengo contra gigantes europeus em épocas distintas.",
+      "anos": "1979, 1980"
+    },
+    {
+      "nome": "Troféu Naranja (Espanha)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1986_trofeunaranja.jpg",
+      "descricao": "Prestigiado torneio internacional de verão realizado pelo Valencia CF. O título de 1986 foi uma importante vitrine internacional para a equipe.",
+      "anos": "1986"
+    },
+    {
+      "nome": "Torneio Octogonal Sul-Americano",
+      "quantidade": 1,
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Trof%C3%A9u_do_Torneio_Octagonal_Sul-Americano_de_1961_CR_Flamengo.jpg",
+      "descricao": "Competição internacional de alto nível realizada no Chile, com a participação de clubes da América do Sul e da Europa, marcando um sucesso rubro-negro no início dos anos 60.",
+      "anos": "1961"
+    },
+    {
+      "nome": "Taça dos Campeões Estaduais Rio-São Paulo",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1956_tacadoscampeoesrj-sp.jpg",
+      "descricao": "Disputa inter-estadual que reunia os campeões do Rio de Janeiro e de São Paulo, crucial para consolidar a rivalidade e o nível técnico entre os estados.",
+      "anos": "1955"
+    },
+    {
+      "nome": "Torneio Internacional de Verão (RJ)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1970_torneioverao.jpg",
+      "descricao": "Torneio amistoso que abria a temporada no Rio de Janeiro, reunindo equipes nacionais e sul-americanas. Conquistado pelo Flamengo em sua própria casa.",
+      "anos": "1970"
+    },
+    {
+      "nome": "Troféu Cidade de Palma de Mallorca (Espanha)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1978_trofeupalmamallorca.jpg",
+      "descricao": "Conquista em terras espanholas que antecedeu a era de ouro do clube, demonstrando a força do time em competições internacionais de pré-temporada.",
+      "anos": "1978"
+    },
+    {
+      "nome": "Torneio Quadrangular de Israel",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1958_torneioquadrangularisrael.jpg",
+      "descricao": "Título conquistado em excursão ao Oriente Médio. Uma vitória que reforçou o nome do clube em um palco internacional incomum para a época.",
+      "anos": "1993"
+    },
+    {
+      "nome": "Taça Cidade de Lima (Peru)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1959_torneiohexagonalperu.jpg",
+      "descricao": "Conquista durante uma das vitoriosas excursões sul-americanas do time, reforçando o prestígio internacional do Flamengo na década de 1950.",
+      "anos": "1959"
+    },
+    {
+      "nome": "Torneio de Cáli (Colômbia)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/1952_trofeufranciscoroman.jpg",
+      "descricao": "Conquista internacional importante na Colômbia, fundamental para dar rodagem internacional à geração que se tornaria campeã mundial anos depois.",
+      "anos": "1975"
+    },
+    {
+      "nome": "Copa dos Campeões (Regional)",
+      "quantidade": 1,
+      "imagem": "https://flaestatistica.com.br/imagens/fotos/CopaCampeoesRegionais_2001.jpg",
+      "descricao": "Torneio regional disputado entre campeões estaduais do Nordeste e do Rio de Janeiro, garantindo ao Flamengo uma vaga na Copa Libertadores do ano seguinte.",
+      "anos": "2001"
+    },
+    {
+      "nome": "Torneio Super Clássicos",
+      "quantidade": 2,
+      "imagem": "https://extra.globo.com/incoming/15777674-0f5-bcb/w448/2015-804630629-taca-super-classico_20150402.jpg",
+      "descricao": "Torneio interestadual recente que coloca em campo os grandes rivais do Rio e de Minas Gerais. O Flamengo obteve o bicampeonato, reafirmando sua força regional.",
+      "anos": "2013, 2015"
+    }
+  ]
+}
